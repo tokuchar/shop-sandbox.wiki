@@ -1,13 +1,13 @@
-main:
+**main:**
 * Java 1.8
 * Springboot
 * Hibernate
 * MySQL
 * Docker
 
-CI:
+**CI:**
 * Jenkins
 * Liquibase
 
-Logs & Monitoring:
+**Logs & Monitoring:**
 * Elasticsearch, Logstash, Kibana
