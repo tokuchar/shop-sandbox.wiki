@@ -20,6 +20,8 @@ default schema: devdb
 
 na roocie (to docelowo będzie deployowane przy pomocy Liquibase - póki co manual :/ ):
 
-    CREATE SCHEMA CLIENT_DB;
-    CREATE SCHEMA MAGAZINE_DB;
-    CREATE SCHEMA TRANSACTIONS_DB;
+```sql
+CREATE SCHEMA CLIENT_DB;
+CREATE SCHEMA MAGAZINE_DB;
+CREATE SCHEMA TRANSACTIONS_DB;
+```
