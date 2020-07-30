@@ -1,7 +1,9 @@
 https://hub.docker.com/_/mysql
 
+```
 docker pull mysql
 docker run --name shop-db -e MYSQL_ROOT_PASSWORD=1234 -d mysql:latest
+```
 
 ```
 docker run \
