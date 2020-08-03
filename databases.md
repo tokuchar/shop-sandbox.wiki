@@ -32,3 +32,8 @@ CREATE SCHEMA CLIENT_DB;
 CREATE SCHEMA MAGAZINE_DB;
 CREATE SCHEMA TRANSACTIONS_DB;
 ```
+
+żeby ponownie wstać mysql-a:
+```
+docker start shop-db
+```
