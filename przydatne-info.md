@@ -1,0 +1,1 @@
+żeby inteliij "łapał" Wam loggery i inne **zabawki lombokowe**: plugins -> lombok -> install
