@@ -1,4 +1,4 @@
-Każdy microservice będzie wystawiał container. Start całego środowiska dobrze jest zrobić przez docker compose up
+Każdy microservice będzie wystawiał docker container. Start całego środowiska dobrze jest zrobić przez docker compose up
 
 **client microservice**:
 z poziomu customer/ :
