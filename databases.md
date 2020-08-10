@@ -8,7 +8,7 @@ docker run --name shop-db -e MYSQL_ROOT_PASSWORD=1234 -d mysql:latest
 ```
 docker run \
     -e MYSQL_ROOT_PASSWORD=1234 \
-    -e MYSQL_DATABASE=devdb \
+    -e MYSQL_DATABASE=CLIENT_DB \
     -e MYSQL_USER=dbuser \
     -e MYSQL_PASSWORD=1234 \
     -p 3306:3306 \
