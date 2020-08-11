@@ -22,7 +22,7 @@ połączenie:
 hostname: 127.0.0.1
 username: root
 password: 1234
-default database: devdb
+default database: CLIENT_DB
 ```
 
 na roocie (to docelowo będzie deployowane przy pomocy Liquibase - póki co manual :/ ):
