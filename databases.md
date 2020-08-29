@@ -14,7 +14,9 @@ docker run \
     -p 3306:3306 \
     -d \
     --name shop-db \
-    mysql:latest
+    mysql:latest \
+    --character-set-server=utf8mb4 \
+    --collation-server=utf8mb4_unicode_ci \
 ```
 
 połączenie:
