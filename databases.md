@@ -27,14 +27,6 @@ password: 1234
 default database: CLIENT_DB
 ```
 
-na roocie (to docelowo będzie deployowane przy pomocy Liquibase - póki co manual :/ ):
-
-```sql
-CREATE SCHEMA CLIENT_DB;
-CREATE SCHEMA MAGAZINE_DB;
-CREATE SCHEMA TRANSACTIONS_DB;
-```
-
 żeby ponownie wstać mysql-a:
 ```
 docker start shop-db
